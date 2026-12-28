@@ -74,9 +74,6 @@
 		"assert": "^2.0.0",
 		"yarn": "1.22.22"
 	},
-	"resolutions": {
-		"glob": "9"
-	},
 	"directories": {
 		"test": "test"
 	},
